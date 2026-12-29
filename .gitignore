@@ -31,7 +31,8 @@ override.tf.json
 genmedia-agent-demos
 genmedia-izumi-agent
 .gemini
-.agents
+.agents/*
+!.agents/environment.json
 
 # Persistent deployment configuration profiles
 *.cstudio_bootstrap.conf
